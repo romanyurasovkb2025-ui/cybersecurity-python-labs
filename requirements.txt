@@ -4,3 +4,5 @@ uvicorn
 pydantic>=2
 ruff
 httpx
+requests
+pytest
